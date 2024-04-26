@@ -17,5 +17,6 @@
 |master|pull SEAFTeam/seaf-dzo-example/tree/master onto master|@altershaman|@kmyachin|
 |next|rebase next onto master|@altershaman|@kmyachin|
 |next|code review before contribution|@scicommunity @kmyachin|all|
+|next|contribution|all|all|
 |all|общий контроль за соблюдением данных правил|@scicommunity|@altershaman|
 
